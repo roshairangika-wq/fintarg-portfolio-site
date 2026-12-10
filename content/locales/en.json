@@ -1,0 +1,8 @@
+{
+  "language": "en",
+  "currency": "LKR",
+  "locale": "en-LK",
+  "direction": "ltr",
+  "readyLocales": ["si", "ta"],
+  "note": "Sinhala and Tamil translations require approved copy before publishing."
+}

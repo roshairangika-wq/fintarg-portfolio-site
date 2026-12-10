@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound(){return <main className="subpage container not-found"><div className="section-kicker">404 / NOT FOUND</div><h1>This page took<br/><em>a different route.</em></h1><p className="subpage-lede">The page you’re looking for may have moved or no longer exists.</p><Link href="/" className="button button-primary">Back to home ↗</Link></main>}

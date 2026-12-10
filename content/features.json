@@ -1,0 +1,14 @@
+{
+  "personal": [
+    {"number":"01","title":"See the month ahead","description":"Spot potential cashflow shortfalls and understand your household burn rate before month end.","icon":"↗"},
+    {"number":"02","title":"Make saving feel possible","description":"Get daily savings targets that turn long-term goals into manageable steps.","icon":"◎"},
+    {"number":"03","title":"Understand your whole picture","description":"Track recurring burn and bring your wealth portfolio into one view.","icon":"◫"},
+    {"number":"04","title":"Keep important files close","description":"Store important documents in an encrypted document vault.","icon":"▤"}
+  ],
+  "business": [
+    {"number":"01","title":"Keep the till in view","description":"Use a cash register ledger to keep business transactions organised.","icon":"▦"},
+    {"number":"02","title":"Make payroll clearer","description":"Prepare salary pay slips for your team.","icon":"⌁"},
+    {"number":"03","title":"Understand cash movement","description":"Track recurring outgoings and see the pressure points ahead.","icon":"↗"},
+    {"number":"04","title":"Keep records together","description":"Use the document vault and legal letter generator for everyday paperwork.","icon":"▤"}
+  ]
+}
